@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- NEWS SEO META TAGS - See head-meta-tags-template.html for full reference -->
+  <title>Article Headline Here - Publisher Name</title>
+
+  <!-- Robots: max-image-preview:large is REQUIRED for Discover/Top Stories -->
+  <meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot-news" content="index, follow">
+  <link rel="canonical" href="https://www.example.com/category/2026/03/06/article-slug">
+
+  <!-- Article metadata -->
+  <meta property="article:published_time" content="2026-03-06T08:00:00Z">
+  <meta property="article:modified_time" content="2026-03-06T10:30:00Z">
+  <meta property="article:author" content="https://www.example.com/authors/jane-doe">
+  <meta property="article:section" content="Technology">
+  <meta property="article:tag" content="AI, Machine Learning, Technology">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Article Headline Here">
+  <meta property="og:description" content="A concise 150-160 character description of the article for social sharing and SERP snippets.">
+  <meta property="og:url" content="https://www.example.com/category/2026/03/06/article-slug">
+  <meta property="og:image" content="https://www.example.com/images/article-hero-1200x630.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Descriptive alt text for the hero image">
+  <meta property="og:site_name" content="Publisher Name">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@PublisherHandle">
+  <meta name="twitter:creator" content="@AuthorHandle">
+  <meta name="twitter:title" content="Article Headline Here">
+  <meta name="twitter:description" content="A concise 150-160 character description of the article.">
+  <meta name="twitter:image" content="https://www.example.com/images/article-hero-1200x630.jpg">
+  <meta name="twitter:image:alt" content="Descriptive alt text for the hero image">
+
+  <!-- RSS Feed Auto-Discovery -->
+  <link rel="alternate" type="application/rss+xml" title="Publisher Name - Latest News" href="https://www.example.com/rss.xml">
+  <link rel="alternate" type="application/rss+xml" title="Publisher Name - Technology" href="https://www.example.com/technology/rss.xml">
+
+  <!-- Preconnect & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+  <link rel="stylesheet" href="/css/main.css">
+
+  <!-- JSON-LD: NewsArticle Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": "Article Headline Here (Max 110 Characters Recommended)",
+    "description": "A concise summary of the article in 150-160 characters.",
+    "image": [
+      "https://www.example.com/images/article-hero-1200x630.jpg",
+      "https://www.example.com/images/article-hero-1200x900.jpg",
+      "https://www.example.com/images/article-hero-1200x1200.jpg"
+    ],
+    "datePublished": "2026-03-06T08:00:00+00:00",
+    "dateModified": "2026-03-06T10:30:00+00:00",
+    "author": [{
+      "@type": "Person",
+      "name": "Jane Doe",
+      "url": "https://www.example.com/authors/jane-doe",
+      "jobTitle": "Senior Technology Reporter",
+      "sameAs": [
+        "https://twitter.com/janedoe",
+        "https://www.linkedin.com/in/janedoe"
+      ]
+    }],
+    "publisher": {
+      "@type": "NewsMediaOrganization",
+      "name": "Publisher Name",
+      "url": "https://www.example.com",
+      "logo": { "@type": "ImageObject", "url": "https://www.example.com/images/logo-600x60.png", "width": 600, "height": 60 },
+      "sameAs": ["https://twitter.com/PublisherHandle", "https://www.facebook.com/PublisherPage"]
+    },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.example.com/category/2026/03/06/article-slug" },
+    "articleSection": "Technology",
+    "keywords": ["AI", "Machine Learning", "Technology"],
+    "wordCount": 1200,
+    "isAccessibleForFree": true
+  }
+  </script>
+
+  <!-- JSON-LD: BreadcrumbList Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.example.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Technology", "item": "https://www.example.com/technology/" },
+      { "@type": "ListItem", "position": 3, "name": "Article Headline Here" }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- SITE HEADER -->
+  <header role="banner">
+    <nav aria-label="Primary navigation">
+      <!-- Navigation links here -->
+    </nav>
+  </header>
+
+  <!-- BREADCRUMB NAVIGATION -->
+  <nav aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><a href="/technology/">Technology</a></li>
+      <li aria-current="page">Article Headline Here</li>
+    </ol>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <article itemscope itemtype="https://schema.org/NewsArticle">
+
+      <!-- ARTICLE HEADER -->
+      <header>
+        <p><a href="/technology/">Technology</a></p>
+        <h1 itemprop="headline">Article Headline Here</h1>
+        <p itemprop="description">A concise summary of the article in 1-2 sentences.</p>
+      </header>
+
+      <!-- AUTHOR BYLINE -->
+      <div role="contentinfo" aria-label="Article metadata">
+        <address rel="author">
+          <a href="/authors/jane-doe" itemprop="author" itemscope itemtype="https://schema.org/Person">
+            <img src="/images/authors/jane-doe-48x48.jpg"
+                 alt="Jane Doe"
+                 width="48" height="48"
+                 loading="lazy">
+            <span itemprop="name">Jane Doe</span>
+          </a>
+        </address>
+        <time itemprop="datePublished" datetime="2026-03-06T08:00:00Z">March 6, 2026</time>
+        <time itemprop="dateModified" datetime="2026-03-06T10:30:00Z">Updated March 6, 2026</time>
+      </div>
+
+      <!-- HERO IMAGE -->
+      <figure>
+        <img src="/images/article-hero-1200x630.jpg"
+             alt="Descriptive alt text for the hero image"
+             width="1200" height="630"
+             itemprop="image"
+             loading="eager"
+             fetchpriority="high">
+        <figcaption>Image credit: Source Name / Agency</figcaption>
+      </figure>
+
+      <!-- ARTICLE BODY -->
+      <div itemprop="articleBody">
+        <!-- Article content paragraphs, subheadings, images, embeds go here -->
+        <p>Article body content...</p>
+      </div>
+
+      <!-- ARTICLE FOOTER: TAGS / RELATED -->
+      <footer>
+        <div aria-label="Article tags">
+          <span>Tags:</span>
+          <a href="/tags/ai/" rel="tag">AI</a>
+          <a href="/tags/machine-learning/" rel="tag">Machine Learning</a>
+        </div>
+      </footer>
+
+    </article>
+
+    <!-- RELATED ARTICLES SECTION -->
+    <aside aria-label="Related articles">
+      <h2>Related Articles</h2>
+      <!-- Related article cards here -->
+    </aside>
+  </main>
+
+  <!-- SITE FOOTER -->
+  <footer role="contentinfo">
+    <!-- Footer links, about, contact, policies -->
+  </footer>
+
+</body>
+</html>

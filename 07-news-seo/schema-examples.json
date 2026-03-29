@@ -1,0 +1,233 @@
+{
+  "_comment": "Copy-pasteable JSON-LD schema examples for news sites. Place each object inside a <script type='application/ld+json'> tag.",
+
+  "newsArticle": {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": "City Council Approves New Transit Plan",
+    "image": [
+      "https://example.com/photos/16x9/transit.jpg",
+      "https://example.com/photos/4x3/transit.jpg",
+      "https://example.com/photos/1x1/transit.jpg"
+    ],
+    "datePublished": "2026-03-05T08:00:00-05:00",
+    "dateModified": "2026-03-05T14:30:00-05:00",
+    "author": {
+      "@type": "Person",
+      "name": "Jane Rivera",
+      "url": "https://example.com/staff/jane-rivera"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Metro Daily News",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://example.com/logo.png"
+      }
+    },
+    "description": "The city council voted 7-2 to fund a light rail expansion connecting downtown to the airport.",
+    "mainEntityOfPage": "https://example.com/news/transit-plan-approved"
+  },
+
+  "reportageNewsArticle": {
+    "@context": "https://schema.org",
+    "@type": "ReportageNewsArticle",
+    "headline": "Inside the Factory: Workers Describe Safety Failures",
+    "image": ["https://example.com/photos/16x9/factory.jpg"],
+    "datePublished": "2026-02-18T06:00:00-05:00",
+    "dateModified": "2026-02-18T12:00:00-05:00",
+    "author": {
+      "@type": "Person",
+      "name": "Carlos Mendes",
+      "url": "https://example.com/staff/carlos-mendes"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Metro Daily News",
+      "logo": { "@type": "ImageObject", "url": "https://example.com/logo.png" }
+    },
+    "description": "An investigative report based on interviews with 30 current and former factory employees.",
+    "mainEntityOfPage": "https://example.com/investigations/factory-safety"
+  },
+
+  "analysisNewsArticle": {
+    "@context": "https://schema.org",
+    "@type": ["ReportageNewsArticle", "AnalysisNewsArticle"],
+    "headline": "What the New Trade Tariffs Mean for Consumer Prices",
+    "image": ["https://example.com/photos/16x9/tariffs.jpg"],
+    "datePublished": "2026-03-01T09:00:00-05:00",
+    "author": {
+      "@type": "Person",
+      "name": "Priya Sharma",
+      "url": "https://example.com/staff/priya-sharma"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Metro Daily News",
+      "logo": { "@type": "ImageObject", "url": "https://example.com/logo.png" }
+    },
+    "description": "An analysis of how new import tariffs will ripple through supply chains and affect retail pricing."
+  },
+
+  "opinionNewsArticle": {
+    "@context": "https://schema.org",
+    "@type": "OpinionNewsArticle",
+    "headline": "The Transit Plan Does Not Go Far Enough",
+    "image": ["https://example.com/photos/16x9/opinion-transit.jpg"],
+    "datePublished": "2026-03-06T07:00:00-05:00",
+    "author": {
+      "@type": "Person",
+      "name": "Editorial Board",
+      "url": "https://example.com/editorial-board"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Metro Daily News",
+      "logo": { "@type": "ImageObject", "url": "https://example.com/logo.png" }
+    },
+    "description": "Our editorial board argues the approved plan needs bolder investment in bus rapid transit."
+  },
+
+  "reviewNewsArticle": {
+    "@context": "https://schema.org",
+    "@type": "ReviewNewsArticle",
+    "headline": "Book Review: 'The Water Wars' by David Chen",
+    "image": ["https://example.com/photos/16x9/book-review.jpg"],
+    "datePublished": "2026-02-25T10:00:00-05:00",
+    "author": {
+      "@type": "Person",
+      "name": "Marta Lopez",
+      "url": "https://example.com/staff/marta-lopez"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Metro Daily News",
+      "logo": { "@type": "ImageObject", "url": "https://example.com/logo.png" }
+    },
+    "description": "A critical review of Chen's new nonfiction account of global freshwater conflicts."
+  },
+
+  "backgroundNewsArticle": {
+    "@context": "https://schema.org",
+    "@type": "BackgroundNewsArticle",
+    "headline": "Explainer: How Light Rail Funding Works",
+    "image": ["https://example.com/photos/16x9/explainer-rail.jpg"],
+    "datePublished": "2026-03-04T11:00:00-05:00",
+    "dateModified": "2026-03-05T09:00:00-05:00",
+    "author": {
+      "@type": "Person",
+      "name": "Jane Rivera",
+      "url": "https://example.com/staff/jane-rivera"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Metro Daily News",
+      "logo": { "@type": "ImageObject", "url": "https://example.com/logo.png" }
+    },
+    "description": "A backgrounder on federal and state funding mechanisms for public transit infrastructure."
+  },
+
+  "liveBlogPosting": {
+    "@context": "https://schema.org",
+    "@type": "LiveBlogPosting",
+    "headline": "Live: Election Night Results",
+    "description": "Rolling coverage of city council election results as votes are counted.",
+    "coverageStartTime": "2026-11-03T18:00:00-05:00",
+    "coverageEndTime": "2026-11-04T02:00:00-05:00",
+    "datePublished": "2026-11-03T18:00:00-05:00",
+    "dateModified": "2026-11-03T22:30:00-05:00",
+    "author": { "@type": "Organization", "name": "Metro Daily News" },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Metro Daily News",
+      "logo": { "@type": "ImageObject", "url": "https://example.com/logo.png" }
+    },
+    "liveBlogUpdate": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Polls close in eastern districts",
+        "datePublished": "2026-11-03T19:00:00-05:00",
+        "articleBody": "Voting has ended in all eastern districts with reported 68% turnout."
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "First results in from District 4",
+        "datePublished": "2026-11-03T20:15:00-05:00",
+        "articleBody": "District 4 reports preliminary counts showing incumbent leading 52-48."
+      }
+    ]
+  },
+
+  "claimReview": {
+    "@context": "https://schema.org",
+    "@type": "ClaimReview",
+    "url": "https://example.com/factcheck/rainfall-claim",
+    "claimReviewed": "Annual rainfall in region X doubled since 2020",
+    "author": { "@type": "Organization", "name": "Metro Daily News" },
+    "datePublished": "2026-03-02T08:00:00-05:00",
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": 2,
+      "bestRating": 5,
+      "worstRating": 1,
+      "alternateName": "Mostly False"
+    },
+    "itemReviewed": {
+      "@type": "Claim",
+      "author": { "@type": "Person", "name": "Senator A. Smith" },
+      "datePublished": "2026-02-20",
+      "appearance": "https://example.com/video/senator-interview"
+    }
+  },
+
+  "paywalledNewsArticle": {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": "Exclusive: Behind the Merger Deal",
+    "datePublished": "2026-03-03T07:00:00-05:00",
+    "author": { "@type": "Person", "name": "Tom Baker" },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Metro Daily News",
+      "logo": { "@type": "ImageObject", "url": "https://example.com/logo.png" }
+    },
+    "isAccessibleForFree": false,
+    "hasPart": [
+      {
+        "@type": "WebPageElement",
+        "isAccessibleForFree": false,
+        "cssSelector": ".paywall-content"
+      }
+    ]
+  },
+
+  "speakableNewsArticle": {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": "New Climate Report Warns of Accelerating Ice Loss",
+    "datePublished": "2026-03-05T06:00:00-05:00",
+    "author": { "@type": "Person", "name": "Dr. Amy Lin" },
+    "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": [".article-headline", ".article-summary"]
+    },
+    "url": "https://example.com/news/climate-report-2026"
+  },
+
+  "videoObjectLiveStream": {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "Live: Governor Press Conference on Infrastructure",
+    "description": "Watch the governor announce the new infrastructure spending bill.",
+    "thumbnailUrl": "https://example.com/thumbnails/press-conf.jpg",
+    "uploadDate": "2026-03-06T09:00:00-05:00",
+    "contentUrl": "https://example.com/video/press-conf-stream",
+    "embedUrl": "https://example.com/embed/press-conf-stream",
+    "publication": {
+      "@type": "BroadcastEvent",
+      "isLiveBroadcast": true,
+      "startDate": "2026-03-06T10:00:00-05:00",
+      "endDate": "2026-03-06T11:00:00-05:00"
+    }
+  }
+}

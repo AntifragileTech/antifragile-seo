@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Google News Sitemap Template
+  Namespace: http://www.google.com/schemas/sitemap-news/0.9
+  Schema:    https://www.google.com/schemas/sitemap-news/0.9/sitemap-news.xsd
+
+  Rules:
+  - Maximum 1,000 <url> entries per news sitemap file
+  - Only include articles published within the last 48 hours
+  - Remove older articles or strip their <news:news> metadata
+  - Use a sitemap index file if you need multiple news sitemaps
+
+  Replace all placeholder values (wrapped in curly braces) with real data.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+
+  <!-- Article 1 -->
+  <url>
+    <loc>{FULL_CANONICAL_URL}</loc>
+    <!-- Example: https://www.example.com/news/2026/03/breaking-story.html -->
+    <news:news>
+      <news:publication>
+        <news:name>{PUBLICATION_NAME}</news:name>
+        <!-- Must match the name shown on news.google.com exactly -->
+        <news:language>{LANG_CODE}</news:language>
+        <!-- ISO 639 code: en, es, fr, de, zh-cn, zh-tw, pt, etc. -->
+      </news:publication>
+      <news:publication_date>{DATE_OR_DATETIME}</news:publication_date>
+      <!--
+        W3C date formats accepted:
+        YYYY-MM-DD                        (date only)
+        YYYY-MM-DDThh:mmTZD              (date + hours/minutes)
+        YYYY-MM-DDThh:mm:ssTZD           (date + hours/minutes/seconds)
+        YYYY-MM-DDThh:mm:ss.sTZD         (date + fractional seconds)
+
+        TZD = timezone designator: Z (UTC) or +hh:mm / -hh:mm
+        Example: 2026-03-06T14:30:00+05:30
+        Use the ORIGINAL publish time, not the sitemap update time.
+      -->
+      <news:title>{ARTICLE_HEADLINE}</news:title>
+      <!-- The article title/headline as it appears on the page -->
+    </news:news>
+  </url>
+
+  <!-- Article 2 -->
+  <url>
+    <loc>{FULL_CANONICAL_URL_2}</loc>
+    <news:news>
+      <news:publication>
+        <news:name>{PUBLICATION_NAME}</news:name>
+        <news:language>{LANG_CODE}</news:language>
+      </news:publication>
+      <news:publication_date>{DATE_OR_DATETIME_2}</news:publication_date>
+      <news:title>{ARTICLE_HEADLINE_2}</news:title>
+    </news:news>
+  </url>
+
+  <!-- Add more <url> blocks as needed (up to 1,000 total) -->
+
+</urlset>
