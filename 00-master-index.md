@@ -1,6 +1,6 @@
 # SEO Guidelines — Master Index
 
-**Last updated:** 2026-03-28
+**Last updated:** 2026-03-30
 **Status:** Phase 4 COMPLETE — All sources consolidated, enriched, and deduplicated
 
 ---
@@ -24,6 +24,7 @@
 ## 03-content-strategy: Content Strategy
 
 - [Content Creation Workflow](03-content-strategy/content-creation-workflow.md) (4,291 lines)
+- [Gsc Content Audit](03-content-strategy/gsc-content-audit.md) — URL health tiers (DEAD→PERFORMANCE), E-E-A-T checklist, NLP gap analysis, crawl budget
 - [Content Distribution](03-content-strategy/content-distribution.md) (1,167 lines)
 - [Content Frameworks](03-content-strategy/content-frameworks.md) (3,792 lines)
 - [Content Optimization](03-content-strategy/content-optimization.md) (933 lines)
@@ -82,7 +83,9 @@
 
 ## 09-tools-and-automation: Tools & Automation
 
-- [Analytics Measurement](09-tools-and-automation/analytics-measurement.md) (1,665 lines)
+- [Analytics Measurement](09-tools-and-automation/analytics-measurement.md)
+- [Gsc Regex Filters](09-tools-and-automation/gsc-regex-filters.md) — RE2 patterns for GSC Performance report (branded, intent, local, commercial, page type, featured snippets)
+- [Gsc Query Diagnosis](09-tools-and-automation/gsc-query-diagnosis.md) — Position group analysis, page trajectory (growth/stagnation/saturation/decline), 3 diagnostic scenarios, migration tracking (1,665 lines)
 - [Seo Automation](09-tools-and-automation/seo-automation.md) (2,203 lines)
 - [Seo Checklists](09-tools-and-automation/seo-checklists.md) (1,268 lines)
 - [Seo Tools Stack](09-tools-and-automation/seo-tools-stack.md) (819 lines)
@@ -106,7 +109,7 @@
 
 ---
 
-**Total: 60 content files, 82,072 lines**
+**Total: 63 content files, 82,738 lines**
 
 ### Source Material Coverage
 
